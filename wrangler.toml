@@ -31,7 +31,7 @@ not_found_handling = "none"
 run_worker_first = ["/_admin/*", "!/_admin/assets/*"]
 
 [[kv_namespaces]]
-binding = "LINKS"
+binding = "fe871d795bb14be695d67e00d891bb84"
 
 [[d1_databases]]
 binding = "DB"
