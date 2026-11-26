@@ -31,7 +31,8 @@ not_found_handling = "none"
 run_worker_first = ["/_admin/*", "!/_admin/assets/*"]
 
 [[kv_namespaces]]
-binding = "fe871d795bb14be695d67e00d891bb84"
+binding = "KV"   # ⚠️ 这里务必改回原仓库原本写的变量名（如 KV 或 LINKS），不要填 ID
+id = "fe871d759bb14be695d67e00d891bb84"
 
 [[d1_databases]]
 binding = "DB"
